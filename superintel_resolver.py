@@ -9,7 +9,7 @@ class SuperintelResolver:
     def _to_gateway_url(self, domain: str) -> str:
         clean_domain = domain.strip().lower()
         if not clean_domain.endswith(".superintel"):
-            raise ValueError(f"El dominio '{domain}' debe terminar en .superintel")
+            raise ValueError(f"Domain '{domain}' must end with .superintel")
         sld = clean_domain.removesuffix(".superintel")
         return f"https://{sld}--superintel.fn.limo"
 
