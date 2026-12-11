@@ -1,29 +1,31 @@
-.superintel Resolver (Python SDK)
+# .superintel Resolver (Python SDK)
 
-Lightweight, zero-dependency Python SDK to resolve sovereign AI agent identities, Model Context Protocol (MCP) endpoints, and multichain M2M payment wallets on the .superintel Web3 namespace (Polygon + IPFS).
+Lightweight, zero-dependency Python SDK to resolve sovereign AI agent identities, Model Context Protocol (MCP) endpoints, and multichain M2M payment wallets on the **.superintel** Web3 namespace (Polygon + IPFS).
 
-Overview
+## Overview
 
-Autonomous AI agents require verifiable on-chain identity and frictionless machine-to-machine (M2M) payment rails without relying on centralized intermediaries. .superintel provides a universal, borderless root namespace engineered for agentic ecosystems, allowing developers to resolve standard /.well-known/agent.json manifests directly via hybrid Web2/Web3 gateways.
+Autonomous AI agents require verifiable on-chain identity and frictionless machine-to-machine (M2M) payment rails without relying on centralized intermediaries. **`.superintel`** provides a universal, borderless root namespace engineered for agentic ecosystems, allowing developers to resolve standard `/.well-known/agent.json` manifests directly via hybrid Web2/Web3 gateways.
 
-Features
+## Features
 
-• Zero External Dependencies: Built exclusively with Python's standard library (urllib and json) to avoid version conflicts and installation friction.
-• MCP Discovery Ready: Extracts Model Context Protocol (MCP) transport URLs (sse / stdio) directly from decentralized agent manifests.
-• Native M2M Settlement: Resolves multichain crypto payment addresses (Polygon, Ethereum, Base, Solana, Bitcoin) for autonomous API billing.
-• On-Chain Verifiable: Anchored to ERC-721 assets on Polygon Mainnet with immutable IPFS metadata hosting.
+* **Zero External Dependencies:** Built exclusively with Python's standard library (`urllib` and `json`) to avoid version conflicts and installation friction.
+* **MCP Discovery Ready:** Extracts Model Context Protocol (MCP) transport URLs (`sse` / `stdio`) directly from decentralized agent manifests.
+* **Native M2M Settlement:** Resolves multichain crypto payment addresses (Polygon, Ethereum, Base, Solana, Bitcoin) for autonomous API billing.
+* **On-Chain Verifiable:** Anchored to ERC-721 assets on Polygon Mainnet with immutable IPFS metadata hosting.
 
-Quickstart
+## Quickstart
 
-Clone the repository and run the included live resolution test against agent.superintel:
-bash
-git clone https://github.com/superintel-star/superintel-resolver.git
+Clone the repository and run the included live resolution test against `agent.superintel`:
+
+~~~bash
+git clone https://github.com
 cd superintel-resolver
 python example.py
+~~~
 
-Usage
+## Usage
 
-python
+~~~python
 from superintel_resolver import SuperintelResolver
 
 # Initialize the resolver
@@ -41,12 +43,13 @@ print("MCP Endpoint:", mcp_url)
 # 3. Extract settlement wallet for autonomous payments
 polygon_wallet = resolver.get_payment_wallet(target_domain, network="polygon")
 print("Polygon Wallet:", polygon_wallet)
+~~~
 
+## Standard Manifest Schema (`/.well-known/agent.json`)
 
-Standard Manifest Schema (/.well-known/agent.json)
+Every `.superintel` domain exposes a standardized JSON passport at `https://<sld>--superintel.fn.limo/.well-known/agent.json`:
 
-Every .superintel domain exposes a standardized JSON passport at https://<sld>--superintel.fn.limo/.well-known/agent.json:
-json
+~~~json
 {
   "schema_version": "1.0.0",
   "domain": "agent.superintel",
@@ -59,7 +62,7 @@ json
   "mcp": {
     "protocol_version": "2026-11",
     "transport": "sse",
-    "endpoint": "https://agent--superintel.fn.limo/mcp"
+    "endpoint": "https://fn.limo"
   },
   "payments": {
     "default_currency": "USDC",
@@ -68,14 +71,14 @@ json
     }
   }
 }
+~~~
 
+## Live Reference Node
 
-Live Reference Node
+* **Web3 Domain:** `agent.superintel`
+* **Hybrid Gateway:** `https://fn.limo`
+* **Live Manifest:** `https://fn.limo`
 
-• Web3 Domain: agent.superintel
-• Hybrid Gateway: https://agent--superintel.fn.limo
-• Live Manifest: https://agent--superintel.fn.limo/.well-known/agent.json
+## License
 
-License
-
-Released under the MIT License.
+Released under the [MIT License](LICENSE).
