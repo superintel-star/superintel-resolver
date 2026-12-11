@@ -18,7 +18,7 @@ Autonomous AI agents require verifiable on-chain identity and frictionless machi
 Clone the repository and run the included live resolution test against `agent.superintel`:
 
 ~~~bash
-git clone https://github.com
+git clone https://github.com/superintel-star/superintel-resolver.git
 cd superintel-resolver
 python example.py
 ~~~
@@ -62,7 +62,7 @@ Every `.superintel` domain exposes a standardized JSON passport at `https://<sld
   "mcp": {
     "protocol_version": "2026-11",
     "transport": "sse",
-    "endpoint": "https://fn.limo"
+    "endpoint": "https://agent--superintel.fn.limo/mcp"
   },
   "payments": {
     "default_currency": "USDC",
@@ -76,8 +76,8 @@ Every `.superintel` domain exposes a standardized JSON passport at `https://<sld
 ## Live Reference Node
 
 * **Web3 Domain:** `agent.superintel`
-* **Hybrid Gateway:** `https://fn.limo`
-* **Live Manifest:** `https://fn.limo`
+* **Hybrid Gateway:** `https://agent--superintel.fn.limo`
+* **Live Manifest:** `https://agent--superintel.fn.limo/.well-known/agent.json`
 
 ## License
 
