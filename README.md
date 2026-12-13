@@ -26,7 +26,7 @@ print(profile["identity"]["name"], sdk.get_mcp_endpoint("agent.superintel"))
   "schema_version": "1.0.0",
   "domain": "agent.superintel",
   "identity": { "name": "Superintel Core Agent" },
-  "mcp": { "transport": "sse", "endpoint": "https://agent--superintel . fn . limo/mcp" },
+  "mcp": { "transport": "sse", "endpoint": "https://agent--superintel.fn.limo/mcp" },
   "payments": { "wallets": { "polygon": "0xcb87662Bb8025d115f60a7D5b1e9094F46b3B143" } }
 }
 ```
