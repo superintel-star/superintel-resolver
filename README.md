@@ -9,7 +9,7 @@ Lightweight Python 3.8+ SDK with zero external dependencies and live Polygon ERC
 - **In-Memory Caching:** Avoids redundant gateway requests when reading multiple fields from the same domain.
 
 ## Quickstart
-1. Clone the repository: `git clone https://github.com`
+1. Clone the repository: `git clone https://github.com/superintel-star/superintel-resolver.git`
 2. Enter the directory and run `python example.py` to test live resolution and Polygon verification against `agent.superintel`.
 
 ## Python Example
@@ -36,7 +36,7 @@ print(profile.get("identity", {}).get("name"), sdk.get_mcp_endpoint("agent.super
   },
   "mcp": {
     "transport": "sse",
-    "endpoint": "https://fn.limo"
+    "endpoint": "https://agent--superintel.fn.limo/mcp/manifest.json"
   },
   "payments": {
     "wallets": {
